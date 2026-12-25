@@ -61,3 +61,6 @@
     start();
   });
 })();
+
+// Inside the frame on the official website the link would only lead back to it.
+if (window.top !== window) document.getElementById("site").hidden = true;
