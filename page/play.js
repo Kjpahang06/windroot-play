@@ -62,5 +62,5 @@
   });
 })();
 
-// Inside the frame on the official website the link would only lead back to it.
-if (window.top !== window) document.getElementById("site").hidden = true;
+// Inside the frame on the official website the link would only lead back to it; the frame on itch.io asks for it in its build line.
+if (window.top !== window && !window.BUILD.link) document.getElementById('site').hidden = true;
