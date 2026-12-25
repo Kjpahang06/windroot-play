@@ -1,2 +1,2 @@
 // The files of this build of the game. Written anew for every build.
-window.BUILD = { loader: 'Build/d9643cd0ca2d0ba778df32b3729a9b7c.loader.js', data: 'Build/cded17f9e3e46546ae2a55e03e7880ea.data.br', framework: 'Build/2e3777ff449e1d73485862939e308803.framework.js.br', code: 'Build/72b74a8e2235cd3b44c5b80d9e339fb0.wasm.br', version: '0.10.0' };
+window.BUILD = { loader: 'Build/7983f2fd18801f60a85b35ac52191009.loader.js', data: 'Build/1b2f7143bc0d31391b24fe454e51ca83.data.br', framework: 'Build/0aed92d4106cb289ab589ffc64a73a9b.framework.js.br', code: 'Build/7165fd8fdb836d5912356fd15bb2ec27.wasm.br', version: '0.10.0' };
